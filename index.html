@@ -4,6 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Colibrí Dash</title>
+<meta name="description" content="A free hummingbird arcade game. Flap through a fiesta, dodge the flowers, and chase a high score. Playable in 21 languages.">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Colibrí Dash">
+<meta property="og:title" content="Colibrí Dash — a free hummingbird game">
+<meta property="og:description" content="Flap through a fiesta, dodge the flowers, and chase a high score. Free, playable in 21 languages.">
+<meta property="og:url" content="https://rfigueroa-wolf359.github.io/colibri-dash/">
+<meta property="og:image" content="https://rfigueroa-wolf359.github.io/colibri-dash/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Colibrí Dash — a hummingbird flying through a fiesta of flowers">
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Colibrí Dash — a free hummingbird game">
+<meta name="twitter:description" content="Flap through a fiesta, dodge the flowers, chase a high score. 21 languages.">
+<meta name="twitter:image" content="https://rfigueroa-wolf359.github.io/colibri-dash/preview.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
 <script>window.goatcounter=window.goatcounter||{}</script>
@@ -114,12 +130,8 @@ textarea::placeholder{color:#fff7ec99}
     </div>
   </div>
   <div class="bar">
-    <small id="t-proto"></small>
+    <small class="ver">v2.5</small>
     <label class="langs"><span aria-hidden="true">🌐</span><select id="lang" aria-label="Idioma · Language"><option value="es" lang="es">Español</option><option value="en" lang="en">English</option><option value="pt" lang="pt-BR">Português (BR)</option><option value="fr" lang="fr-CA">Français (CA)</option><option value="frfr" lang="fr-FR">Français (FR)</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="af" lang="af">Afrikaans</option><option value="id" lang="id">Bahasa Indonesia</option><option value="fil" lang="fil">Filipino</option><option value="sw" lang="sw">Kiswahili</option><option value="hi" lang="hi">हिन्दी</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">中文（简体）</option><option value="nah" lang="nah">Nāhuatl</option><option value="yua" lang="yua">Màaya t'àan</option><option value="ru" lang="ru">Русский</option><option value="gn" lang="gn">Avañe’ẽ</option><option value="sv" lang="sv">Svenska</option><option value="no" lang="no">Norsk</option><option value="ko" lang="ko">한국어</option></select></label>
-  </div>
-  <div class="notes">
-    <h2 id="t-nh"></h2>
-    <ul id="t-nl"></ul>
   </div>
 </div>
 <script>
@@ -292,8 +304,7 @@ function applyLang(){
  $('t-how').textContent=L.how;$('t-tap').textContent=L.tap;
  $('t-best').textContent=best?L.best+best:'';$('t-best2').textContent=L.best+best;
  $('t-over').textContent=L.over;$('again').textContent=L.again;$('share').textContent=L.share;
- $('t-proto').textContent=L.proto;{const Q=tx();$('saveBtn').textContent=Q.save;$('nick').placeholder=Q.nick;$('nick').setAttribute('aria-label',Q.nick);$('lbBtn').textContent='🏆 '+Q.lb;$('supBtn').textContent='☕ '+supLabel();$('trophy').setAttribute('aria-label',Q.lb);$('trophy').title=Q.lb;$('lbTitle').textContent='🏆 '+Q.lb;$('tabW').textContent=Q.week;$('tabA').textContent=Q.all;$('t-group').textContent=Q.group;$('lbClose').textContent=Q.close;boardLabels();applyFb()}updMute();$('lang').value=lang;$('t-nh').textContent=L.nh;
- $('t-nl').innerHTML=L.nl.map(x=>`<li>${x}</li>`).join('');
+ {const Q=tx();$('saveBtn').textContent=Q.save;$('nick').placeholder=Q.nick;$('nick').setAttribute('aria-label',Q.nick);$('lbBtn').textContent='🏆 '+Q.lb;$('supBtn').textContent='☕ '+supLabel();$('trophy').setAttribute('aria-label',Q.lb);$('trophy').title=Q.lb;$('lbTitle').textContent='🏆 '+Q.lb;$('tabW').textContent=Q.week;$('tabA').textContent=Q.all;$('t-group').textContent=Q.group;$('lbClose').textContent=Q.close;boardLabels();applyFb()}updMute();$('lang').value=lang;
  setChal();
 }
 applyLang();
