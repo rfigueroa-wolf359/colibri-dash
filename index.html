@@ -33,10 +33,10 @@
 :root{color-scheme:light dark;--bg:light-dark(#2a1240,#1a0b29);--ink:#fff7ec;--sun:#ffb53b;--pink:#ff3d8b;--green:#2e9e5b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,'Baloo 2',system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;overflow-x:clip}
+html{height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,'Baloo 2',system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow-x:clip}
 .wrap{width:100%;max-width:460px;padding:12px 12px 28px;display:flex;flex-direction:column;gap:12px}
-.game{position:relative;width:100%;aspect-ratio:9/16;max-height:82vh;margin:0 auto;border-radius:22px;overflow:hidden;box-shadow:0 0 0 4px #ffb53b,0 0 0 8px #ff3d8b,0 18px 40px #0008;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.game{position:relative;width:100%;aspect-ratio:9/16;max-height:90vh;margin:0 auto;border-radius:22px;overflow:hidden;box-shadow:0 0 0 4px #ffb53b,0 0 0 8px #ff3d8b,0 18px 40px #0008;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
 @supports (aspect-ratio:9/16){.game{height:auto}}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:24px;background:linear-gradient(#0000,#1a0b2999 40%,#1a0b29cc);pointer-events:none}
@@ -130,7 +130,7 @@ textarea::placeholder{color:#fff7ec99}
     </div>
   </div>
   <div class="bar">
-    <small class="ver">v2.5</small>
+    <small class="ver">v2.6</small>
     <label class="langs"><span aria-hidden="true">🌐</span><select id="lang" aria-label="Idioma · Language"><option value="es" lang="es">Español</option><option value="en" lang="en">English</option><option value="pt" lang="pt-BR">Português (BR)</option><option value="fr" lang="fr-CA">Français (CA)</option><option value="frfr" lang="fr-FR">Français (FR)</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="af" lang="af">Afrikaans</option><option value="id" lang="id">Bahasa Indonesia</option><option value="fil" lang="fil">Filipino</option><option value="sw" lang="sw">Kiswahili</option><option value="hi" lang="hi">हिन्दी</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">中文（简体）</option><option value="nah" lang="nah">Nāhuatl</option><option value="yua" lang="yua">Màaya t'àan</option><option value="ru" lang="ru">Русский</option><option value="gn" lang="gn">Avañe’ẽ</option><option value="sv" lang="sv">Svenska</option><option value="no" lang="no">Norsk</option><option value="ko" lang="ko">한국어</option></select></label>
   </div>
 </div>
